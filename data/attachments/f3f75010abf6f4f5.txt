@@ -1,0 +1,209 @@
+🎭️ [ImpuestosDiferidos-CrearNuevo] Preparando entorno para Impuestos Diferidos
+🔐 [ImpuestosDiferidos-CrearNuevo] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [ImpuestosDiferidos-CrearNuevo] Sesión iniciada correctamente
+🔍 [ImpuestosDiferidos-CrearNuevo] Dashboard cargado correctamente
+🔄 [ImpuestosDiferidos-CrearNuevo] Empresa activa "TC Test Company" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [ImpuestosDiferidos-CrearNuevo] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [ImpuestosDiferidos-CrearNuevo] Empresa activa verificada en el header
+✅ [ImpuestosDiferidos-CrearNuevo] Empresa activa: CALCULLIS S.A.
+🎭️ [TC02-DEBUG] Modo debug: captura de endpoints reales sin interceptación
+ℹ️  [TC02-DEBUG] Ejecutando flujo completo SIN interceptación - revisar log [NET] con cuerpos reales
+
+======================================================================
+🎯 INICIANDO FLUJO COMPLETO DE IMPUESTOS DIFERIDOS
+======================================================================
+   • Ano: 2024
+   • Opción saldos: Manual/Sin saldos
+======================================================================
+
+ℹ️  [ImpuestosDiferidosWorkflow] Listener de captura de ID de documento activado
+ℹ️  [ImpuestosDiferidosWorkflow] ConfirmarPedidoInterceptor activado - capturando ID de documento del flujo
+ℹ️  [ImpuestosDiferidosWorkflow] Mock activo: importación de empleados del paso 2 (POST /firestore/create)
+ℹ️  [ImpuestosDiferidosWorkflow] ══════════ MOCK "Enviar pedido" ══════════
+ℹ️  [ImpuestosDiferidosWorkflow] Contexto           : Manual/Sin saldos - inicio del flujo (paso 6 = "Confirmar pedido")
+ℹ️  [ImpuestosDiferidosWorkflow] Env                : CONFIRMAR_PEDIDO_MOCK = 'true'
+ℹ️  [ImpuestosDiferidosWorkflow] Lectura del env    : valor 'true' → el mock queda ACTIVADO
+ℹ️  [ImpuestosDiferidosWorkflow] Config del TC      : confirmarPedidoMock = { enabled: undefined, debugNetwork: true }
+ℹ️  [ImpuestosDiferidosWorkflow] Modo efectivo      : 🔬 MODO DEBUG — sin interceptación; solo se registran los endpoints reales ([NET])
+✅ [ImpuestosDiferidosWorkflow] INTERCEPTARÁ: no (modo debug, solo captura de endpoints reales)
+ℹ️  [ImpuestosDiferidosWorkflow] ═══════════════════════════════════════════
+📋 Navegando a Impuestos Diferidos...
+✅ Navegación completada
+
+📍 Paso 1: Seleccionando año de evaluación
+📊 [ImpuestosDiferidosPage] Paso 1 de 6 verificado
+ℹ️  [ImpuestosDiferidosPage] Seleccionando año de evaluación: 2024
+✅ [ImpuestosDiferidosPage] Año 2024 seleccionado
+✅ [SelectEvaluationYearStep] Paso 1 completado
+
+📍 Paso 2: Seleccionando razón del estudio
+👆 [ImpuestosDiferidosPage] El año seleccionado ya tiene pedidos; se inicia un informe nuevo: Seguir de todos modos
+📊 [ImpuestosDiferidosPage] Paso 2 de 6 verificado
+ℹ️  [ImpuestosDiferidosPage] Seleccionando razón del estudio
+ℹ️  [ImpuestosDiferidosPage] Realizando scroll al fondo de la página
+✅ [ImpuestosDiferidosPage] Scroll al fondo completado - página completamente visible
+ℹ️  [ImpuestosDiferidosPage] El estudio ya tiene un informe NIC 12: se solicita uno nuevo
+👆 [ImpuestosDiferidosPage] Motivo obligatorio para solicitar otro informe del mismo estudio: El estudio tiene una versión nueva
+✅ [ImpuestosDiferidosPage] Informe adicional sobre el mismo estudio confirmado
+✅ [ImpuestosDiferidosPage] Estudio disponible seleccionado
+⏳ [ImpuestosDiferidosPage] Esperando que "Continuar" se habilite (importación de empleados del estudio)
+✅ [ImpuestosDiferidosPage] Botón Continuar HABILITADO
+✅ [SelectReasonStep] Paso 2 completado
+
+📍 Paso 3: Configurando saldos contables
+ℹ️  [ConfigureSaldosContablesStep] Modo: Ingreso manual de saldos contables
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "paMrM8jO26yyOXsP4H9U"
+}
+📊 [ImpuestosDiferidosPage] Paso 3 de 6 verificado
+ℹ️  [ImpuestosDiferidosPage] Ingresando saldos contables manualmente
+👆 [ImpuestosDiferidosPage] Habilita las opciones de saldos manuales: No, deseo seleccionar valores diferentes
+👆 [ImpuestosDiferidosPage] Abre el formulario manual de saldos: Deseo utilizar otros saldos contables
+ℹ️  [ImpuestosDiferidosPage] Avanzando al formulario manual de saldos contables
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "paMrM8jO26yyOXsP4H9U"
+}
+✅ [ImpuestosDiferidosPage] Formulario manual de saldos contables visible
+✅ [ImpuestosDiferidosPage] Seleccionado: No (ingreso manual)
+✅ [ImpuestosDiferidosPage] Estimación autorizada (checkbox marcado)
+ℹ️  [ImpuestosDiferidosPage] AID Final Jubilación: $200
+ℹ️  [ImpuestosDiferidosPage] AID Final Desahucio: $100
+✅ [ImpuestosDiferidosPage] Saldos manuales ingresados
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "paMrM8jO26yyOXsP4H9U"
+}
+✅ [ConfigureSaldosContablesStep] Paso 3 completado
+
+📍 Paso 4: Configurando tasa impositiva
+📊 [ImpuestosDiferidosPage] Paso 4 de 6 verificado
+ℹ️  [ConfigureTaxRateStep] Usando tasa impositiva estándar
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "paMrM8jO26yyOXsP4H9U"
+}
+✅ [ConfigureTaxRateStep] Paso 4 completado
+
+📍 Paso 5: Verificando resumen de información
+📋 [ImpuestosDiferidosWorkflow] Tarifa obtenida del resumen (paso 5)
+{
+  "code": "28",
+  "price": 0.5712267
+}
+📊 [ImpuestosDiferidosPage] Paso 5 de 6 verificado
+
+======================================================================
+🎯 VERIFICANDO RESUMEN PASO 5 - INFORMACIÓN GENERAL
+======================================================================
+   • empresa: CALCULLIS S.A.
+   • anoValoracion: 2024
+   • empleadosActivos: 1289
+   • empleadosJubilados: 8
+   • aidFinalJubilacion: 200.00
+   • aidFinalDesahucio: 100.00
+   • tipoImpuesto: Estándar
+   • tasaImpuesto: 25%
+======================================================================
+
+✅ [ImpuestosDiferidosPage] Sección de resumen visible
+ℹ️  [ImpuestosDiferidosPage] Validando campos del resumen
+✓ [ImpuestosDiferidosPage] Empresa: esperado "CALCULLIS S.A." → actual "CALCULLIS S.A."
+✓ [ImpuestosDiferidosPage] Año de valoración: esperado "2024" → actual "2024"
+✓ [ImpuestosDiferidosPage] Trabajadores activos: esperado "1289" → actual "1289"
+✓ [ImpuestosDiferidosPage] Trabajadores jubilados: esperado "8" → actual "8"
+✓ [ImpuestosDiferidosPage] AID final jubilación: esperado "200.00" → actual "200.00"
+✓ [ImpuestosDiferidosPage] AID final desahucio: esperado "100.00" → actual "100.00"
+✓ [ImpuestosDiferidosPage] Tipo de impuesto: esperado "Estándar" → actual "Estándar"
+✓ [ImpuestosDiferidosPage] Tasa de impuesto: esperado "25%" → actual "25%"
+✅ [ImpuestosDiferidosPage] TODOS LOS DATOS DEL RESUMEN VALIDADOS CORRECTAMENTE
+✅ [VerifyStep5Summary] Resumen de datos validado correctamente
+ℹ️  [ImpuestosDiferidosPage] Confirmando detalles de facturación
+✅ [ImpuestosDiferidosPage] Detalles de facturación confirmados
+✅ [VerifyStep5Summary] Paso 5 completado
+
+📍 Paso 6: Confirmando pedido
+ℹ️  [ConfirmarPedidoStep] MODO DEBUG: sin interceptación - capturando endpoints reales
+
+======================================================================
+🎯 🔬 MODO DEBUG - SIN INTERCEPTACIÓN (red real)
+======================================================================
+   • hosts: todos los hosts backend (*.run.app / *.uc.gateway.dev)
+======================================================================
+
+✅ [ImpuestosDiferidosWorkflow] Logger de red con cuerpos de respuesta activado - ejecutando contra el backend real
+ℹ️  [ImpuestosDiferidosPage] Buscando botón "Confirmar pedido" en Paso 6
+👆 [ImpuestosDiferidosPage] click: Confirmar pedido
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "paMrM8jO26yyOXsP4H9U"
+}
+✅ [ImpuestosDiferidosPage] Botón "Confirmar pedido" clickeado
+⏳ [ConfirmarPedidoStep] Esperando 45s para capturar todas las llamadas al backend real...
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paMrM8jO26yyOXsP4H9U -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":{"estado":"pendiente","empresa":{"ruc":"1717237935001","nombre":"CALCULIS S.A."},"origin":"actuafast","idUser":"V80jQ4MWb4Mr1JYM8dSD8IfSYob2","id":"paMrM8jO26yyOXsP4H9U","createdAt":{"_seconds":1797020773,"_nanoseconds":299000000},"searchIndex":[],"duplicadoConfirmado":{"confirmadoEn":"2026-12-11T20:26:17.484Z","motivo":"version_nueva","confirmadoPor":{"uid":"V80jQ4MWb4Mr1JYM8dSD8IfSYob2","email":"christianjosue321@gmail.com"},"numeroProceso":"136509","pedidoRelacionado":"04V77HoliusQZd7fDOO6","detalle":null},"pasosAvanzados":{"pasosTotales":6,"pasoActual":5},"updatedAt":{"_seconds":1797020790,"_nanoseconds":667000000}},"message":"Operación exitosa","status":200}
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paso5 -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":{"tarifa":{"code":"28","quantity":1297,"price":0.5712267},"id":"paso5","datosFacturacion":{"ruc":"1717237935001","razonSocial":"CALCULIS S.A.","maximoDiaFacturacion":10,"ciudad":"QUITO","direccion":"AVENIDA 6 DE DICIEMBRE Y TOMAS DE BERLANGA edf.","nombreComercial":"CALCULLIS S.A.","telefono":"0963049810","email":"christian.martinez@actuaria.com","salesforceAccountId":"001VD00000RsTofYAF"},"ventaEfectiva":{"datosIncompletos":false,"oportunidad":"006VD00000JYwQ1YAL","estado":"Completado","requiereAnulacion":false,"numeroProceso":"136509","id":"a0FVD000003aoZF2AY","conteoProductosNic12":1,"nombre":"VE-00152985"},"ordenDeCompra":false,"updatedAt":{"_seconds":1797020790,"_nanoseconds":930000000}},"message":"Operación exitosa","status":200}
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/query/custom -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":[{"cobranzas":"cobranzas@actuaria.com","comprobantesElectronicos":"comprobantes-e@actuaria.com","id":"buzonesRespuesta","createdAt":{"_seconds":1793460639,"_nanoseconds":383000000},"comercial":"ventas1@actuaria.com.ec","soportePortal":"soporte-portal@actuaria.com","updatedAt":{"_seconds":1796745426,"_nanoseconds":580000000}},{"minutosAgrupacion":30,"id":"canalesEntrega","productos":[{"codigo":"EA","nombre":"Estudio actuarial (jubilación patronal y desahucio)","canal":"descarga"},{"codigo":"ID","nombre":"Impuestos diferidos","canal":"descarga"},{"codigo":"AF","nombre":"Actas de jubilación patronal","canal":"descarga"},{"codigo":"CTP","nombre":"Control tributario de provisiones","canal":"resultados"},{"codigo":"SB","nombre":"Simulador de beneficios post empleo","canal":"resultados"}],"updatedAt":{"_seconds":1796233617,"_nanoseconds":702000000},"finalizacionHabilitada":true,"estadosHabilitados":true,"recordatorioValidacionHabilitado":true},{"items":[{"codigo":"CG-DIR-01","etiqueta":"Presidente Ejecutivo / CEO","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":1,"estado":"activo"},{"codigo":"CG-DIR-02","etiqueta":"Gerente General","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":2,"estado":"activo"},{"codigo":"CG-DIR-03","etiqueta":"Director General","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":3,"estado":"activo"},{"codigo":"CG-DIR-04","etiqueta":"Director de Área","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":4,"estado":"activo"},{"codigo":"CG-DIR-05","etiqueta":"Socio / Accionista","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":5,"estado":"activo"},{"codigo":"CG-DIR-06","etiqueta":"Miembro de Directorio","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":6,"estado":"activo"},{"codigo":"CG-FIN-01","etiqueta":"Geren… [truncado, 34331 chars]
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/query/custom -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":[{"cobranzas":"cobranzas@actuaria.com","comprobantesElectronicos":"comprobantes-e@actuaria.com","id":"buzonesRespuesta","createdAt":{"_seconds":1793460639,"_nanoseconds":383000000},"comercial":"ventas1@actuaria.com.ec","soportePortal":"soporte-portal@actuaria.com","updatedAt":{"_seconds":1796745426,"_nanoseconds":580000000}},{"minutosAgrupacion":30,"id":"canalesEntrega","productos":[{"codigo":"EA","nombre":"Estudio actuarial (jubilación patronal y desahucio)","canal":"descarga"},{"codigo":"ID","nombre":"Impuestos diferidos","canal":"descarga"},{"codigo":"AF","nombre":"Actas de jubilación patronal","canal":"descarga"},{"codigo":"CTP","nombre":"Control tributario de provisiones","canal":"resultados"},{"codigo":"SB","nombre":"Simulador de beneficios post empleo","canal":"resultados"}],"updatedAt":{"_seconds":1796233617,"_nanoseconds":702000000},"finalizacionHabilitada":true,"estadosHabilitados":true,"recordatorioValidacionHabilitado":true},{"items":[{"codigo":"CG-DIR-01","etiqueta":"Presidente Ejecutivo / CEO","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":1,"estado":"activo"},{"codigo":"CG-DIR-02","etiqueta":"Gerente General","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":2,"estado":"activo"},{"codigo":"CG-DIR-03","etiqueta":"Director General","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":3,"estado":"activo"},{"codigo":"CG-DIR-04","etiqueta":"Director de Área","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":4,"estado":"activo"},{"codigo":"CG-DIR-05","etiqueta":"Socio / Accionista","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":5,"estado":"activo"},{"codigo":"CG-DIR-06","etiqueta":"Miembro de Directorio","grupo":"ALTA_DIRECCION","grupoEtiqueta":"Alta dirección","ordenGrupo":1,"ordenEnGrupo":6,"estado":"activo"},{"codigo":"CG-FIN-01","etiqueta":"Geren… [truncado, 34331 chars]
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://p.clarity.ms/collect -> 204
+ℹ️  [ImpuestosDiferidosWorkflow]   body: 
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/workflow/ingresar-pedido -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":{"detalleWorkflow":"projects/act-compass-stage-proj/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage","executionName":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f","mensaje":"OK","statusExecution":"CREATED","respuesta":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f"},"message":"Operación exitosa","status":200}
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paso6 -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":{"workflow":{"executionName":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f","statusExecution":"CREATED","detalleWorkflow":"projects/act-compass-stage-proj/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage","mensaje":"OK","respuesta":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f"},"id":"paso6","updatedAt":{"_seconds":1797020799,"_nanoseconds":107000000}},"message":"Operación exitosa","status":200}
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] GET https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/workflow/status?ambiente=parametros_globales_pruebas&name=projects%2F72574958900%2Flocations%2Fus-central1%2Fworkflows%2Fwf_creacion_pedido_estandar_stage%2Fexecutions%2F6c55c091-79d5-4f03-9bfe-6e68360ea52f -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":{"detalleWorkflow":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f","executionName":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f","mensaje":"OK","statusExecution":"ACTIVE","respuesta":{}},"message":"Operación exitosa","status":200}
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://soporte.plus.actuaria.com/ingest/v1/web/i?batch=0_10_11304_kyes -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: <sin cuerpo disponible>
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://soporte.plus.actuaria.com/ingest/v1/web/i?batch=0_11_4929_kyes -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: <sin cuerpo disponible>
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://soporte.plus.actuaria.com/ingest/v1/web/i?batch=0_12_3811_kyes -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: <sin cuerpo disponible>
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://soporte.plus.actuaria.com/ingest/v1/web/i?batch=0_13_204_kyes -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: <sin cuerpo disponible>
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://p.clarity.ms/collect -> 204
+ℹ️  [ImpuestosDiferidosWorkflow]   body: 
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] GET https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/workflow/status?ambiente=parametros_globales_pruebas&name=projects%2F72574958900%2Flocations%2Fus-central1%2Fworkflows%2Fwf_creacion_pedido_estandar_stage%2Fexecutions%2F6c55c091-79d5-4f03-9bfe-6e68360ea52f -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":{"detalleWorkflow":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f","executionName":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f","mensaje":"OK","statusExecution":"SUCCEEDED","respuesta":{"ejecucion_automatica":{},"estadoOperativo":"Planificado","idAccount":"001VD00000RsTofYAF","idOpportunity":"006VD00000fiA7JYAU","idVentaEfectiva":"a0FVD00000AhS6X2AV","numeroProceso":"149081","pedidoSecundario":{},"estadoPedido":"solicitado"}},"message":"Operación exitosa","status":200}
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "paMrM8jO26yyOXsP4H9U"
+}
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paso6 -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":{"id":"paso6","workflow":{"executionName":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f","mensaje":"OK","statusExecution":"SUCCEEDED","detalleWorkflow":"projects/72574958900/locations/us-central1/workflows/wf_creacion_pedido_estandar_stage/executions/6c55c091-79d5-4f03-9bfe-6e68360ea52f","respuesta":{"estadoOperativo":"Planificado","idAccount":"001VD00000RsTofYAF","idVentaEfectiva":"a0FVD00000AhS6X2AV","ejecucion_automatica":{},"numeroProceso":"149081","pedidoSecundario":{},"estadoPedido":"solicitado","idOpportunity":"006VD00000fiA7JYAU"}},"updatedAt":{"_seconds":1797020819,"_nanoseconds":674000000}},"message":"Operación exitosa","status":200}
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paMrM8jO26yyOXsP4H9U -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   body: {"ok":true,"data":{"empresa":{"ruc":"1717237935001","nombre":"CALCULIS S.A."},"origin":"actuafast","idUser":"V80jQ4MWb4Mr1JYM8dSD8IfSYob2","id":"paMrM8jO26yyOXsP4H9U","createdAt":{"_seconds":1797020773,"_nanoseconds":299000000},"searchIndex":[],"duplicadoConfirmado":{"confirmadoEn":"2026-12-11T20:26:17.484Z","motivo":"version_nueva","confirmadoPor":{"uid":"V80jQ4MWb4Mr1JYM8dSD8IfSYob2","email":"christianjosue321@gmail.com"},"numeroProceso":"136509","pedidoRelacionado":"04V77HoliusQZd7fDOO6","detalle":null},"pasosAvanzados":{"pasosTotales":6,"pasoActual":5},"estado":"solicitado","numeroProceso":"149081","codigoVentaEfectiva":"VE-00152985","updatedAt":{"_seconds":1797020819,"_nanoseconds":833000000}},"message":"Operación exitosa","status":200}
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] GET https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/salesforce/consultar_venta_efectiva/149081 -> 200
+ℹ️  [ImpuestosDiferidosWorkflow]   💾 Respuesta completa guardada en test-results/debug-network/consultar_venta_efectiva.json
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://p.clarity.ms/collect -> 204
+ℹ️  [ImpuestosDiferidosWorkflow]   body: 
+
+✅ ✅ ✅ [ConfirmarPedidoStep] DEBUG COMPLETADO - revisa el log [NET] con los endpoints y cuerpos reales
+
+
+✅ ✅ ✅ [ImpuestosDiferidosWorkflow] ✅ FLUJO COMPLETO DE IMPUESTOS DIFERIDOS FINALIZADO EXITOSAMENTE
+
+
+======================================================================
+🎯 RESUMEN DE EJECUCIÓN
+======================================================================
+   • pasos: 6 pasos completados (con confirmación de pedido)
+   • saldosContables: Manual/Sin saldos
+   • plantillaDescargada: No
+   • tasaImpositiva: Estándar
+======================================================================
+
+✅ [TC02-DEBUG] Captura de endpoints reales completada
+
+✅ ✅ ✅ [TC02-DEBUG] TC02-DEBUG finalizado exitosamente
+
+
+ℹ️  9 non-blocking error(s) ignored by filter.
+
+📋 7 console message(s) logged to stderr

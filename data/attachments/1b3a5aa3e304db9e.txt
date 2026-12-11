@@ -1,0 +1,260 @@
+🎭️ [ImpuestosDiferidos-CrearNuevo] Preparando entorno para Impuestos Diferidos
+🔐 [ImpuestosDiferidos-CrearNuevo] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [ImpuestosDiferidos-CrearNuevo] Sesión iniciada correctamente
+🔍 [ImpuestosDiferidos-CrearNuevo] Dashboard cargado correctamente
+🔄 [ImpuestosDiferidos-CrearNuevo] Empresa activa "TC Test Company" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [ImpuestosDiferidos-CrearNuevo] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [ImpuestosDiferidos-CrearNuevo] Empresa activa verificada en el header
+✅ [ImpuestosDiferidos-CrearNuevo] Empresa activa: CALCULLIS S.A.
+🎭️ [TC04] Carga de archivo válido de saldos contables
+ℹ️  [TC04] Ejecutando flujo con archivo válido
+
+======================================================================
+🎯 INICIANDO FLUJO COMPLETO DE IMPUESTOS DIFERIDOS
+======================================================================
+   • Ano: 2025
+   • Opción saldos: Con archivo
+======================================================================
+
+ℹ️  [ImpuestosDiferidosWorkflow] Listener de captura de ID de documento activado
+ℹ️  [ImpuestosDiferidosWorkflow] ConfirmarPedidoInterceptor activado - capturando ID de documento del flujo
+ℹ️  [ImpuestosDiferidosWorkflow] Mock activo: importación de empleados del paso 2 (POST /firestore/create)
+ℹ️  [ImpuestosDiferidosWorkflow] ══════════ MOCK "Enviar pedido" ══════════
+ℹ️  [ImpuestosDiferidosWorkflow] Contexto           : Con archivo - inicio del flujo (paso 6 = "Confirmar pedido")
+ℹ️  [ImpuestosDiferidosWorkflow] Env                : CONFIRMAR_PEDIDO_MOCK = 'true'
+ℹ️  [ImpuestosDiferidosWorkflow] Lectura del env    : valor 'true' → el mock queda ACTIVADO
+ℹ️  [ImpuestosDiferidosWorkflow] Config del TC      : confirmarPedidoMock = { enabled: true, debugNetwork: false }
+ℹ️  [ImpuestosDiferidosWorkflow] Modo efectivo      : 🟢 MOCK ACTIVADO — los endpoints del paso final serán interceptados (el backend real NO se toca)
+✅ [ImpuestosDiferidosWorkflow] INTERCEPTARÁ: sí
+ℹ️  [ImpuestosDiferidosWorkflow] ═══════════════════════════════════════════
+📋 Navegando a Impuestos Diferidos...
+✅ Navegación completada
+
+📍 Paso 1: Seleccionando año de evaluación
+📊 [ImpuestosDiferidosPage] Paso 1 de 6 verificado
+ℹ️  [ImpuestosDiferidosPage] Seleccionando año de evaluación: 2025
+✅ [ImpuestosDiferidosPage] Año 2025 seleccionado
+✅ [SelectEvaluationYearStep] Paso 1 completado
+
+📍 Paso 2: Seleccionando razón del estudio
+📊 [ImpuestosDiferidosPage] Paso 2 de 6 verificado
+ℹ️  [ImpuestosDiferidosPage] Seleccionando razón del estudio
+ℹ️  [ImpuestosDiferidosPage] Realizando scroll al fondo de la página
+✅ [ImpuestosDiferidosPage] Scroll al fondo completado - página completamente visible
+✅ [ImpuestosDiferidosPage] Estudio disponible seleccionado
+⏳ [ImpuestosDiferidosPage] Esperando que "Continuar" se habilite (importación de empleados del estudio)
+✅ [ImpuestosDiferidosPage] Botón Continuar HABILITADO
+✅ [SelectReasonStep] Paso 2 completado
+
+📍 Paso 3: Configurando saldos contables
+ℹ️  [ConfigureSaldosContablesStep] Modo: Subida de archivo de saldos contables
+ℹ️  [ConfigureSaldosContablesStep]   • Archivo: impuestosdif2.xlsx
+ℹ️  [ConfigureSaldosContablesStep]   • Descargar plantilla: SÍ
+ℹ️  [ConfigureSaldosContablesStep]   • Validación esperada: Backend valida estructura y contenido del Excel
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "XcJJPjswNQQNyFM7vYMZ"
+}
+📊 [ImpuestosDiferidosPage] Paso 3 de 6 verificado
+ℹ️  [ConfigureSaldosContablesStep] Paso 3.1 - Seleccionando opción "Sí" para saldos contables
+ℹ️  [ImpuestosDiferidosPage] Seleccionando opción "Sí tengo saldos contables"...
+ℹ️  [ImpuestosDiferidosPage] Acción: Hace visible el botón "Descargar Plantilla" y controles de carga
+👆 [ImpuestosDiferidosPage] Habilita las opciones de saldos manuales: No, deseo seleccionar valores diferentes
+👆 [ImpuestosDiferidosPage] Abre el formulario manual de saldos: Deseo utilizar otros saldos contables
+ℹ️  [ImpuestosDiferidosPage] Avanzando al formulario manual de saldos contables
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "XcJJPjswNQQNyFM7vYMZ"
+}
+✅ [ImpuestosDiferidosPage] Formulario manual de saldos contables visible
+✅ [ImpuestosDiferidosPage] ✅ Opción "Sí" seleccionada - Botón de descarga y controles de carga están ahora disponibles
+✅ [ConfigureSaldosContablesStep] Opción "Sí" seleccionada - mostrando controles de carga
+
+======================================================================
+🎯 Paso 3.2 - DESCARGANDO Y VALIDANDO PLANTILLA
+======================================================================
+   • tipoValidacion: Estructura de archivo Excel
+   • columnasRequeridas: Nombre,Cédula,Saldo acumulado AID JP,Saldo acumulado AID BD
+======================================================================
+
+ℹ️  [ImpuestosDiferidosPage] 🔍 Buscando botón de descarga: "Descargar plantilla"
+ℹ️  [ImpuestosDiferidosPage] ✅ Botón de descarga está visible
+ℹ️  [ImpuestosDiferidosPage] 🖱️ Haciendo clic en botón de descarga...
+ℹ️  [ImpuestosDiferidosPage] 📄 Nombre del archivo descargado: plantilla.xlsx
+✅ [ImpuestosDiferidosPage] 📥 Plantilla de Impuestos Diferidos guardada: ./tests/data/download/plantilla.xlsx
+ℹ️  [ImpuestosDiferidosPage] 🔎 Validando estructura y contenido de la plantilla...
+📂 Archivo encontrado: ./tests/data/download/plantilla.xlsx
+📊 Hojas encontradas: Saldos por empleado
+🔍 Validando estructura de plantilla de Impuestos Diferidos...
+📋 Total de columnas encontradas: 4
+📋 Headers: Nombre, Cédula, Saldo acumulado AID JP, Saldo acumulado AID BD
+✅ Headers encontrados: 4 columnas
+  ✅ Nombre encontrado
+  ✅ Cédula encontrado
+  ✅ Saldo acumulado AID JP encontrado
+  ✅ Saldo acumulado AID BD encontrado
+✅ 4/4 columnas requeridas encontradas
+✅ Se encontraron 1297 filas (incluyendo header)
+✅ Plantilla de Impuestos Diferidos validada correctamente
+📊 Estructura de plantilla verificada - lista para datos de saldos
+✅ [ImpuestosDiferidosPage] ✅ Plantilla de Impuestos Diferidos validada correctamente
+ℹ️  [ImpuestosDiferidosPage] 📎 Plantilla conservada para generar el archivo válido: ./tests/data/download/plantilla.xlsx
+✅ [ConfigureSaldosContablesStep] ✅ Plantilla descargada y validada exitosamente
+ℹ️  [ConfigureSaldosContablesStep] Estructura verificada: 4 columnas requeridas presentes
+ℹ️  [ConfigureSaldosContablesStep] Archivo válido generado desde la plantilla: tests/data/download/generated/impuestosDiferidos-generated.xlsx (1297 trabajadores, totales 129700/64850)
+⏳ [ConfigureSaldosContablesStep] Pausa de 1.5 segundos para estabilización de UI
+
+======================================================================
+🎯 Paso 3.3 - SUBIENDO ARCHIVO VÁLIDO DE SALDOS CONTABLES
+======================================================================
+   • archivo: tests/data/download/generated/impuestosDiferidos-generated.xlsx
+   • validaciónEsperada: Backend valida estructura y datos
+======================================================================
+
+ℹ️  [ImpuestosDiferidosPage] 📤 Iniciando carga de archivo de saldos contables
+ℹ️  [ImpuestosDiferidosPage]    • Ruta local: tests/data/download/generated/impuestosDiferidos-generated.xlsx
+✅ [ImpuestosDiferidosPage] ✅ Archivo cargado en el formulario - Enviando al servidor para validación
+✅ [ConfigureSaldosContablesStep] Archivo "tests/data/download/generated/impuestosDiferidos-generated.xlsx" subido al servidor
+⏳ [ConfigureSaldosContablesStep] Esperando 5 segundos para procesamiento del archivo en el servidor
+ℹ️  [ConfigureSaldosContablesStep] Verificando estado del botón Continuar (archivo válido)
+
+======================================================================
+🎯 VERIFICANDO ESTADO DEL BOTÓN
+======================================================================
+   • estado: HABILITADO
+======================================================================
+
+ℹ️  [ImpuestosDiferidosPage] Estado esperado: HABILITADO
+✅ [ImpuestosDiferidosPage] Botón Continuar está HABILITADO
+✅ [ConfigureSaldosContablesStep] ✅ Botón Continuar se habilitó correctamente después de validación
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "XcJJPjswNQQNyFM7vYMZ"
+}
+✅ [ConfigureSaldosContablesStep] Paso 3 completado
+
+📍 Paso 4: Configurando tasa impositiva
+📊 [ImpuestosDiferidosPage] Paso 4 de 6 verificado
+ℹ️  [ConfigureTaxRateStep] Usando tasa impositiva estándar
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "XcJJPjswNQQNyFM7vYMZ"
+}
+✅ [ConfigureTaxRateStep] Paso 4 completado
+
+📍 Paso 6: Confirmando pedido
+⏳ [ConfirmarPedidoStep] Esperando que el resumen obtenga la tarifa del pedido
+📋 [ImpuestosDiferidosWorkflow] Tarifa obtenida del resumen (paso 5)
+{
+  "code": "28",
+  "price": 0.5712267
+}
+✅ [ImpuestosDiferidosWorkflow] Tarifa del pedido disponible antes de confirmar (28)
+ℹ️  [ConfirmarPedidoStep] MODO MOCK: armando interceptación antes de hacer clic en "Confirmar pedido"
+
+======================================================================
+🎯 ARMANDO INTERCEPTACIÓN DE ENDPOINTS (MOCKOON-STYLE)
+======================================================================
+   • ingresarPedido: [object Object]
+   • workflowEstado: [object Object]
+   • paso6: [object Object]
+   • upsertDocumento: [object Object]
+   • consultarVentaEfectiva: [object Object]
+======================================================================
+
+✅ [ImpuestosDiferidosWorkflow] 🟢 MOCK ACTIVO: interceptando los endpoints del paso "Confirmar pedido"
+ℹ️  [ImpuestosDiferidosWorkflow]    1) POST workflow/ingresar-pedido
+ℹ️  [ImpuestosDiferidosWorkflow]    2) PUT  firestore/upsert/paso6
+ℹ️  [ImpuestosDiferidosWorkflow]    3) GET  workflow/status (catch-all → SUCCEEDED)
+ℹ️  [ImpuestosDiferidosWorkflow]    4) PUT  firestore/upsert/{docId}
+ℹ️  [ImpuestosDiferidosWorkflow]    5) GET  salesforce/consultar_venta_efectiva/{procesoId}
+✅ [ImpuestosDiferidosWorkflow] Rutas de interceptación registradas
+ℹ️  [ImpuestosDiferidosPage] Buscando botón "Confirmar pedido" en Paso 6
+👆 [ImpuestosDiferidosPage] click: Confirmar pedido
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "XcJJPjswNQQNyFM7vYMZ"
+}
+ℹ️  [ImpuestosDiferidosWorkflow] 🟢 [MOCK] Respondido por el mock: PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/XcJJPjswNQQNyFM7vYMZ
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/XcJJPjswNQQNyFM7vYMZ -> 200
+✅ [ImpuestosDiferidosPage] Botón "Confirmar pedido" clickeado
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paso5 -> 200
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/query/custom -> 200
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/query/custom -> 200
+ℹ️  [ImpuestosDiferidosWorkflow] 🟢 [MOCK] Respondido por el mock: POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/workflow/ingresar-pedido
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/workflow/ingresar-pedido -> 200
+ℹ️  [ImpuestosDiferidosWorkflow] 🟢 [MOCK] Respondido por el mock: PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paso6
+
+======================================================================
+🎯 📡 ENDPOINTS INTERCEPTADOS (MOCKOON-STYLE)
+======================================================================
+   • total: 3
+======================================================================
+
+
+======================================================================
+🎯 ▶ POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/workflow/ingresar-pedido
+======================================================================
+   • status: 200
+   • response: [object Object]
+======================================================================
+
+
+======================================================================
+🎯 ▶ PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paso6
+======================================================================
+   • status: 200
+   • response: [object Object]
+======================================================================
+
+
+======================================================================
+🎯 ▶ PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/XcJJPjswNQQNyFM7vYMZ
+======================================================================
+   • status: 200
+   • response: [object Object]
+======================================================================
+
+ℹ️  [ConfirmarPedidoStep] Verificando pantalla final de confirmación
+ℹ️  [ImpuestosDiferidosPage] Verificando pantalla final de confirmación del pedido
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paso6 -> 200
+ℹ️  [ImpuestosDiferidosWorkflow] Interceptado (workflow estado): GET https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/workflow/status?ambiente=parametros_globales_pruebas&name=projects%2F72574958900%2Flocations%2Fus-central1%2Fworkflows%2Fwf_creacion_pedido_estandar_stage%2Fexecutions%2F58ef1b9d-4292-47c9-bb54-8183dd53b429
+ℹ️  [ImpuestosDiferidosWorkflow] 🟢 [MOCK] Respondido por el mock: GET https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/workflow/status?ambiente=parametros_globales_pruebas&name=projects%2F72574958900%2Flocations%2Fus-central1%2Fworkflows%2Fwf_creacion_pedido_estandar_stage%2Fexecutions%2F58ef1b9d-4292-47c9-bb54-8183dd53b429
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] GET https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/workflow/status?ambiente=parametros_globales_pruebas&name=projects%2F72574958900%2Flocations%2Fus-central1%2Fworkflows%2Fwf_creacion_pedido_estandar_stage%2Fexecutions%2F58ef1b9d-4292-47c9-bb54-8183dd53b429 -> 200
+ℹ️  [ImpuestosDiferidosWorkflow] 🟢 [MOCK] Respondido por el mock: PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paso6
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/paso6 -> 200
+📋 [ImpuestosDiferidosWorkflow] ID de documento capturado del flujo
+{
+  "reportDocumentId": "XcJJPjswNQQNyFM7vYMZ"
+}
+ℹ️  [ImpuestosDiferidosWorkflow] 🟢 [MOCK] Respondido por el mock: PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/XcJJPjswNQQNyFM7vYMZ
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] PUT https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/firestore/upsert/XcJJPjswNQQNyFM7vYMZ -> 200
+ℹ️  [ImpuestosDiferidosWorkflow] 🟢 [MOCK] Respondido por el mock: GET https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/salesforce/consultar_venta_efectiva/690876
+ℹ️  [ImpuestosDiferidosWorkflow] [NET] GET https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/salesforce/consultar_venta_efectiva/690876 -> 200
+✅ [ImpuestosDiferidosPage] Confirmación del pedido visible - fecha de entrega / proceso / valoración
+✅ [ConfirmarPedidoStep] Confirmación del pedido verificada
+📊 [ConfirmarPedidoStep] Endpoints interceptados: 5 de los esperados
+✅ [ConfirmarPedidoStep] Pedido confirmado - endpoints interceptados correctamente
+
+✅ ✅ ✅ [ImpuestosDiferidosWorkflow] ✅ FLUJO COMPLETO DE IMPUESTOS DIFERIDOS FINALIZADO EXITOSAMENTE
+
+
+======================================================================
+🎯 RESUMEN DE EJECUCIÓN
+======================================================================
+   • pasos: 6 pasos completados (con confirmación de pedido)
+   • saldosContables: Con archivo
+   • plantillaDescargada: Sí
+   • tasaImpositiva: Estándar
+======================================================================
+
+✅ [TC04] Flujo con archivo válido completado
+
+✅ ✅ ✅ [TC04] TC04 finalizado exitosamente
+
+
+ℹ️  9 non-blocking error(s) ignored by filter.
+
+📋 7 console message(s) logged to stderr

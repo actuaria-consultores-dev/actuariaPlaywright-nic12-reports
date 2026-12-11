@@ -1,0 +1,48 @@
+🎭️ [ImpuestosDiferidos-MisInformesNic12Busqueda] Preparando entorno para la búsqueda de informes NIC12
+🔐 [ImpuestosDiferidos-MisInformesNic12Busqueda] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [ImpuestosDiferidos-MisInformesNic12Busqueda] Sesión iniciada correctamente
+🔍 [ImpuestosDiferidos-MisInformesNic12Busqueda] Dashboard cargado correctamente
+🔄 [ImpuestosDiferidos-MisInformesNic12Busqueda] Empresa activa "TC Test Company Plan Enterprise" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [ImpuestosDiferidos-MisInformesNic12Busqueda] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [ImpuestosDiferidos-MisInformesNic12Busqueda] Empresa activa verificada en el header
+✅ [ImpuestosDiferidos-MisInformesNic12Busqueda] Empresa activa: CALCULLIS S.A.
+🎭️ [TC18-01] Búsqueda por proceso 138227 y apertura del detalle del informe (TC21-01)
+ℹ️  [TC18-01] TC21-01 se valida en este mismo test porque reutiliza la fila filtrada por TC18-01
+🎭️ [MisInformesNic12-SearchDetailWorkflow] Iniciando flujo: búsqueda del proceso 138227 y detalle del informe
+🔍 [ImpuestosDiferidosPage] Navegando a Mis Informes NIC12: /dashboard/impuestos-diferidos/mis-informes-nic12
+✅ [ImpuestosDiferidosPage] Navegación a Mis Informes NIC12 completada
+⏳ [ImpuestosDiferidosPage] Esperando el listado de informes
+✅ [ImpuestosDiferidosPage] Listado de informes cargado
+✅ [MisInformesNic12-SearchDetailWorkflow] Listado de informes cargado
+👆 [ImpuestosDiferidosPage] Filtrar por "138227": Buscador de informes
+⏳ [ImpuestosDiferidosPage] Esperando el listado de informes
+✅ [ImpuestosDiferidosPage] Listado de informes cargado
+⏳ [ImpuestosDiferidosPage] Esperando contador de informes = 1
+✅ [ImpuestosDiferidosPage] Contador verificado: 1 informe(s)
+✅ [ImpuestosDiferidosPage] Filtro "138227" aplicado: Mis informes 1
+⏳ [ImpuestosDiferidosPage] Esperando contador de informes = 1
+✅ [ImpuestosDiferidosPage] Contador verificado: 1 informe(s)
+✅ [MisInformesNic12-SearchDetailWorkflow] Búsqueda verificada: 1-1 de 1 / contador 1
+ℹ️  [ImpuestosDiferidosPage] ESTADO de la fila: "Solicitado"
+👆 [ImpuestosDiferidosPage] Abrir detalle del proceso 138227: Ver estado
+✅ [ImpuestosDiferidosPage] Detalle abierto: https://act-compass-stage-proj.firebaseapp.com/dashboard/impuestos-diferidos/mis-informes-nic12/04V77HoliusQZd7fDOO6
+✅ [MisInformesNic12-SearchDetailWorkflow] URL y título del detalle verificados
+📊 [ImpuestosDiferidosPage] Verificando el detalle del informe
+⏳ [ImpuestosDiferidosPage] Esperando el detalle del informe
+✅ [ImpuestosDiferidosPage] Detalle del informe cargado
+✅ [ImpuestosDiferidosPage] Línea de estados verificada: Solicitado → En Proceso → Ejecutado → Finalizado
+ℹ️  [ImpuestosDiferidosPage] Etapa activa del detalle: 1 (4 etapas)
+✅ [MisInformesNic12-SearchDetailWorkflow] Etapa activa coherente con el ESTADO "Solicitado" (paso 1)
+
+✅ ✅ ✅ [MisInformesNic12-SearchDetailWorkflow] Flujo de búsqueda por proceso y detalle del informe completado
+
+✅ [TC18-01] Búsqueda por proceso y detalle del informe verificados
+
+✅ ✅ ✅ [TC18-01] TC18-01 finalizado exitosamente
+
+
+ℹ️  14 non-blocking error(s) ignored by filter.
+
+📋 10 console message(s) logged to stderr

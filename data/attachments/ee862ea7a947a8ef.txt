@@ -1,0 +1,43 @@
+🎭️ [ImpuestosDiferidos-MisInformesNic12Paginacion] Preparando entorno para la paginación de informes NIC12
+🔐 [ImpuestosDiferidos-MisInformesNic12Paginacion] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [ImpuestosDiferidos-MisInformesNic12Paginacion] Sesión iniciada correctamente
+🔍 [ImpuestosDiferidos-MisInformesNic12Paginacion] Dashboard cargado correctamente
+🔄 [ImpuestosDiferidos-MisInformesNic12Paginacion] Empresa activa "TC Test Company" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [ImpuestosDiferidos-MisInformesNic12Paginacion] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [ImpuestosDiferidos-MisInformesNic12Paginacion] Empresa activa verificada en el header
+✅ [ImpuestosDiferidos-MisInformesNic12Paginacion] Empresa activa: CALCULLIS S.A.
+🎭️ [TC19-01] Búsqueda sin coincidencias ("ZZZZ") y estado vacío del listado
+ℹ️  [TC19-01] Buscando un texto inexistente → contador 0 → mensaje de vacío (sin tabla/footer)
+🎭️ [MisInformesNic12-EmptySearchWorkflow] Iniciando flujo: búsqueda sin coincidencias ("ZZZZ")
+🔍 [ImpuestosDiferidosPage] Navegando a Mis Informes NIC12: /dashboard/impuestos-diferidos/mis-informes-nic12
+✅ [ImpuestosDiferidosPage] Navegación a Mis Informes NIC12 completada
+⏳ [ImpuestosDiferidosPage] Esperando el listado de informes
+✅ [ImpuestosDiferidosPage] Listado de informes cargado
+ℹ️  [ImpuestosDiferidosPage] Extrayendo total de informes desde la paginación
+ℹ️  [ImpuestosDiferidosPage] Texto de paginación: "1–10 de 2377"
+✅ [ImpuestosDiferidosPage] Total de informes extraído: 2377
+ℹ️  [MisInformesNic12-EmptySearchWorkflow] Informes en la empresa antes de buscar: 2377
+👆 [ImpuestosDiferidosPage] Filtrar por "ZZZZ": Buscador de informes
+⏳ [ImpuestosDiferidosPage] Esperando el listado de informes
+✅ [ImpuestosDiferidosPage] Listado de informes cargado
+⏳ [ImpuestosDiferidosPage] Esperando contador de informes = 0
+✅ [ImpuestosDiferidosPage] Contador verificado: 0 informe(s)
+✅ [ImpuestosDiferidosPage] Filtro "ZZZZ" aplicado: Mis informes 0
+📊 [ImpuestosDiferidosPage] Verificando el estado vacío del listado
+⏳ [ImpuestosDiferidosPage] Esperando contador de informes = 0
+✅ [ImpuestosDiferidosPage] Contador verificado: 0 informe(s)
+✅ [ImpuestosDiferidosPage] Estado vacío verificado: "Sin resultados para "ZZZZ""
+✅ [MisInformesNic12-EmptySearchWorkflow] Estado vacío por búsqueda verificado
+
+✅ ✅ ✅ [MisInformesNic12-EmptySearchWorkflow] Flujo de búsqueda sin coincidencias completado
+
+✅ [TC19-01] Estado vacío por búsqueda verificado
+
+✅ ✅ ✅ [TC19-01] TC19-01 finalizado exitosamente
+
+
+ℹ️  14 non-blocking error(s) ignored by filter.
+
+📋 10 console message(s) logged to stderr

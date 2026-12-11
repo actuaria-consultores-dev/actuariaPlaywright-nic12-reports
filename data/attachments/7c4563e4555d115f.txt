@@ -1,0 +1,37 @@
+🎭️ [ImpuestosDiferidos-MisInformesNic12Paginacion] Preparando entorno para la paginación de informes NIC12
+🔐 [ImpuestosDiferidos-MisInformesNic12Paginacion] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [ImpuestosDiferidos-MisInformesNic12Paginacion] Sesión iniciada correctamente
+🔍 [ImpuestosDiferidos-MisInformesNic12Paginacion] Dashboard cargado correctamente
+🔄 [ImpuestosDiferidos-MisInformesNic12Paginacion] Empresa activa "TC Test Company Plan Enterprise" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [ImpuestosDiferidos-MisInformesNic12Paginacion] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [ImpuestosDiferidos-MisInformesNic12Paginacion] Empresa activa verificada en el header
+✅ [ImpuestosDiferidos-MisInformesNic12Paginacion] Empresa activa: CALCULLIS S.A.
+🎭️ [TC20-01] Tamaño de página fijo y navegación a la página siguiente
+ℹ️  [TC20-01] Verificando footer 1-10 → siguiente página 11-20 → tamaño fijo 10 filas por página
+🎭️ [MisInformesNic12-PaginationWorkflow] Iniciando flujo: paginación del listado de informes
+🔍 [ImpuestosDiferidosPage] Navegando a Mis Informes NIC12: /dashboard/impuestos-diferidos/mis-informes-nic12
+✅ [ImpuestosDiferidosPage] Navegación a Mis Informes NIC12 completada
+⏳ [ImpuestosDiferidosPage] Esperando el listado de informes
+✅ [ImpuestosDiferidosPage] Listado de informes cargado
+⚠️  [MisInformesNic12-PaginationWorkflow] El listado rediseñado no expone "Filas por página"; se valida el tamaño fijo de 10.
+👆 [ImpuestosDiferidosPage] Seleccionar 10: Filas por página
+ℹ️  [ImpuestosDiferidosPage] El listado no expone "Filas por página" (rediseño): se verificó el tamaño fijo de 10.
+ℹ️  [ImpuestosDiferidosPage] Extrayendo total de informes desde la paginación
+ℹ️  [ImpuestosDiferidosPage] Texto de paginación: "1–10 de 2378"
+✅ [ImpuestosDiferidosPage] Total de informes extraído: 2378
+ℹ️  [MisInformesNic12-PaginationWorkflow] Total de informes: 2378
+👆 [ImpuestosDiferidosPage] Ir a la página siguiente: Paginación
+✅ [ImpuestosDiferidosPage] Página siguiente: "1-10 de 2378" → "11-20 de 2378"
+
+✅ ✅ ✅ [MisInformesNic12-PaginationWorkflow] Flujo de paginación del listado completado
+
+✅ [TC20-01] Paginación del listado verificada
+
+✅ ✅ ✅ [TC20-01] TC20-01 finalizado exitosamente
+
+
+ℹ️  14 non-blocking error(s) ignored by filter.
+
+📋 10 console message(s) logged to stderr
